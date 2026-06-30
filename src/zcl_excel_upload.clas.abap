@@ -1,0 +1,32 @@
+CLASS zcl_excel_upload DEFINITION
+PUBLIC
+FINAL
+CREATE PUBLIC.
+
+PUBLIC SECTION.
+
+CLASS-METHODS create_template
+IMPORTING
+it_data TYPE ZTT_EMP_UPLOAD
+EXPORTING
+ev_file TYPE xstring.
+
+CLASS-METHODS read_excel
+IMPORTING
+iv_file TYPE xstring
+EXPORTING
+et_data TYPE ZTT_EMP_UPLOAD.
+
+ENDCLASS.
+
+CLASS zcl_excel_upload IMPLEMENTATION.
+
+  METHOD create_template.
+
+  ENDMETHOD.
+
+  METHOD read_excel.
+
+  ENDMETHOD.
+
+ENDCLASS.

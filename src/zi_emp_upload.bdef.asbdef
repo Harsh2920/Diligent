@@ -1,0 +1,15 @@
+managed implementation in class zbp_i_emp_upload unique;
+
+define behavior for ZI_EMP_UPLOAD alias Employee
+persistent table zemp_upload
+lock master
+{
+  create;
+  update;
+  delete;
+
+  action DownloadTemplate;
+
+  action UploadExcel parameter ZEMP_EXCEL_PARAM;
+
+}
